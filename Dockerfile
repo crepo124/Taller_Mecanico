@@ -23,7 +23,7 @@ FROM tomcat:11.0-jdk21-temurin
 
 ENV LANG=C.UTF-8 \
     LC_ALL=C.UTF-8 \
-    JAVA_OPTS="-Xms64m -Xmx384m -Dfile.encoding=UTF-8 -Duser.timezone=UTC"
+    JAVA_OPTS="-Xms64m -Xmx256m -XX:MaxMetaspaceSize=128m -Dfile.encoding=UTF-8 -Duser.timezone=UTC"
 
 RUN rm -rf "$CATALINA_HOME/webapps" \
     && mkdir -p "$CATALINA_HOME/webapps"

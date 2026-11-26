@@ -27,7 +27,7 @@ variables de entorno; no hay credenciales escritas en el código.
 | `DB_USER` | `u64jp5tzs3mssc5f` |
 | `DB_PASSWORD` | La contraseña del add-on (secreta) |
 | `DB_SSL` | `false` |
-| `JAVA_OPTS` | `-Xms64m -Xmx384m -Dfile.encoding=UTF-8 -Duser.timezone=UTC` |
+| `JAVA_OPTS` | `-Xms64m -Xmx256m -XX:MaxMetaspaceSize=128m -Dfile.encoding=UTF-8 -Duser.timezone=UTC` |
 
 ## Opción A: Web Service manual
 

@@ -1,0 +1,14 @@
+# NetBeans / compilación
+build/
+dist/
+nbproject/private/
+*.war
+*.class
+
+# Entornos locales
+.env
+.env.*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

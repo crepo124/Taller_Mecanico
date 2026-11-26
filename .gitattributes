@@ -1,0 +1,9 @@
+* text=auto
+
+# Docker y scripts necesitan LF, aunque el repo se clone en Windows
+Dockerfile text eol=lf
+*.sh text eol=lf
+
+# Binarios
+*.jar binary
+*.war binary

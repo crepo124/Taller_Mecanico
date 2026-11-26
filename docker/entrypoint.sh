@@ -1,0 +1,9 @@
+#!/bin/sh
+set -e
+
+PORT="${PORT:-8080}"
+
+# Render asigna el puerto en $PORT; Tomcat por defecto usa 8080.
+sed -i "s/port=\"8080\"/port=\"${PORT}\"/" "$CATALINA_HOME/conf/server.xml"
+
+exec "$CATALINA_HOME/bin/catalina.sh" run

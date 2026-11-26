@@ -1,0 +1,10 @@
+.git
+.gitignore
+.gitattributes
+build
+dist
+nbproject
+private
+*.war
+*.md
+render.yaml

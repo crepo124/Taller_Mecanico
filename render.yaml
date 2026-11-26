@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: taller-api
+    runtime: docker
+    plan: free
+    region: frankfurt
+    branch: main
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/salud
+    envVars:
+      - key: DB_HOST
+        value: bgjkzaxgs1gpnfwt4c27-mysql.services.clever-cloud.com
+      - key: DB_PORT
+        value: "3306"
+      - key: DB_NAME
+        value: bgjkzaxgs1gpnfwt4c27
+      - key: DB_USER
+        value: u64jp5tzs3mssc5f
+      - key: DB_PASSWORD
+        sync: false
+      - key: DB_SSL
+        value: "false"
+      - key: JAVA_OPTS
+        value: "-Xms64m -Xmx384m -Dfile.encoding=UTF-8 -Duser.timezone=UTC"
